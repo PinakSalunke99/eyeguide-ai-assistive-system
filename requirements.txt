@@ -1,0 +1,5 @@
+opencv-python
+SpeechRecognition
+pillow
+openai
+pyaudio
